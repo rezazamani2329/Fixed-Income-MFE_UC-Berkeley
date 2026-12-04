@@ -18,20 +18,19 @@ The reports were typeset in LaTeX.
 | Area | Topics |
 |---|---|
 | Bond math | Prices, yields, spot and forward rates, duration and convexity |
-| Yield curve | Bootstrapping the term structure, curve fitting, principal components of yield changes |
-| Short-rate models | Vasicek, Cox–Ingersoll–Ross, Ho–Lee and Hull–White; interest-rate trees and calibration |
-| Interest-rate derivatives | Forwards, futures and swaps; caps, floors and swaptions |
-| Risk | Hedging interest-rate risk, key-rate durations, scenario analysis |
+| Yield curve | Building and analysing the term structure of interest rates |
+| Short-rate models | Hull–White model, interest-rate trees |
+| Interest-rate derivatives | Derivatives and options on interest rates, Treasury futures |
 
 ## How the pieces fit
 
 ```mermaid
 flowchart LR
     P["Bond prices"] --> Y["Spot and forward curve"]
-    Y --> M["Short-rate model<br/>Vasicek, CIR, Ho–Lee, Hull–White"]
+    Y --> M["Short-rate model<br/>Hull–White"]
     M --> T["Calibrated interest-rate tree"]
-    T --> D["Price derivatives<br/>caps, floors, swaptions, MBS"]
-    Y --> R["Risk: duration, convexity, key rates"]
+    T --> D["Price interest-rate<br/>derivatives and options"]
+    Y --> R["Risk: duration and convexity"]
 ```
 
 ## Key relations
