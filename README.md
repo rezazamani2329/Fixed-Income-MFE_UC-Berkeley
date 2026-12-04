@@ -9,7 +9,6 @@ Written reports for UC Berkeley MFE **230I Fixed Income Markets**. The course co
 | [MFE230I (2).pdf](MFE230I%20(2).pdf) | 54 |
 | [MFE230I (3).pdf](MFE230I%20(3).pdf) | 15 |
 | [MFE230I (4).pdf](MFE230I%20(4).pdf) | 9 |
-| [MFE230I (5).pdf](MFE230I%20(5).pdf) | 54 |
 
 The reports were typeset in LaTeX.
 
